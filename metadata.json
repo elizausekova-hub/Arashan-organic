@@ -1,0 +1,6 @@
+{
+  "name": "Arashan Organic",
+  "description": "Премиум эко-продукты Кыргызстана высокого качества с доставкой по городу. Натуральный горный мед, альпийские чаи и дикие орехи.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
